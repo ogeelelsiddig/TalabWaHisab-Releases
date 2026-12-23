@@ -1,0 +1,5 @@
+version=1.0.1
+package=https://raw.githubusercontent.com/ogeelelsiddig/TalabWaHisab-Releases/main/TalabWaHisab-update-1.0.1.zip
+sha256=39fc7de3c46cdaa9e8006acfa5bc4665483bf2089c0b2f79ac54e812de8434d4
+minVersion=1.0.0
+notes=Customers payment types, employees, treasury, payroll, expenses
