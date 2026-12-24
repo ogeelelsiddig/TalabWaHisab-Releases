@@ -1,6 +1,6 @@
 version=1.0.1
 package=https://github.com/ogeelelsiddig/TalabWaHisab-Releases/releases/download/v1.0.1/TalabWaHisab-update-1.0.1.zip
-sha256=2f3081d6cd80a3bab7615736f8285ef7f7a3ec4f1a486555546dc3f57b44ddc3
+sha256=2e9ca6cbfd599c3a94ae5a9e335bc7509943af38dce04257456225bc204423ba
 minVersion=1.0.0
-notesAr=شاشة موظفين مستقلة في القائمة الجانبية مع صرف الراتب، وإصلاحات الشريط الجانبي، والعمليات والذمم ومحطات المطبخ والوصفات والتكلفة وأسباب الإلغاء والخصم وقائمة إعادة الطباعة.
-notesEn=Standalone employees screen in the sidebar with salary payment, sidebar fixes, operations and receivables, kitchen stations, recipes and costing, defined cancel/discount reasons and reprint queue.
+notesAr=التحديث الأول: شاشة موظفين مستقلة، العمليات والذمم ومحطات المطبخ والوصفات والتكلفة وأسباب الإلغاء والخصم وإعادة الطباعة، العد الأعمى والاسترداد باعتماد مشرف وتذكرة إلغاء المطبخ وأعمار الذمم والجرد الدوري، تسريع الأداء، شريط تنبيه التحديث بأيقونة، نافذة تحديث مدمجة، رسم صالة تزايدي، وطلب منتهٍ مقروء بدل الشاشة الباهتة.
+notesEn=First update: standalone employees screen, operations and receivables, kitchen stations, recipes and costing, defined cancel/discount reasons and reprint queue, blind shift count, supervisor-approved refunds, kitchen cancellation tickets, receivables aging and cycle count, performance improvements, update banner with icon, compact update window, incremental hall rendering, and a readable finished-order view instead of a faded screen.
