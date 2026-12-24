@@ -1,6 +1,6 @@
-version=1.0.1
-package=https://github.com/ogeelelsiddig/TalabWaHisab-Releases/releases/download/v1.0.1/TalabWaHisab-update-1.0.1.zip
-sha256=2e9ca6cbfd599c3a94ae5a9e335bc7509943af38dce04257456225bc204423ba
+version=1.0.2
+package=https://github.com/ogeelelsiddig/TalabWaHisab-Releases/releases/download/v1.0.2/TalabWaHisab-update-1.0.2.zip
+sha256=eaedf7e75b58a630d45c11986eb770731993c8709fe7fb236c45ee11698af276
 minVersion=1.0.0
-notesAr=العد الأعمى عند إغلاق الوردية، الاسترداد باعتماد مشرف، تذكرة إلغاء المطبخ، أعمار الذمم، الجرد الدوري، أداء أسرع، وشاشة طلب منتهٍ مقروءة.
-notesEn=Blind shift count, supervisor-approved refunds, kitchen cancellation tickets, receivables aging, cycle count, faster performance, and a readable finished-order view.
+notesAr=نافذة تحديث مدمجة جديدة تظهر بعد التحديث مباشرة، وصافي الراتب ينخفض أثناء كتابة الخصم، مع كل تحسينات الإصدار السابق. التحديث من داخل البرنامج دون إعادة تثبيت ودون فقدان البيانات.
+notesEn=New compact update window that appears right after updating, salary net updates while typing the deduction, plus all previous improvements. Update from inside the app without reinstalling or losing data.
